@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    width: 800px;
+    height: 500px;
+    
+}
+.header{
+    width: 100%;
+    height: 20%;
+    background-color: brown;
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+.navigate{
+    width: 100%;
+    height: 20%;
+    background-color: chartreuse;
+}
+.box{
+    width: 100%;
+    height: 40%;
+    background-color: rgb(42, 122, 165);
+    display: flex;
+}
+.aside{
+   width: 40%;
+   height: 100%;
+   background-color: coral;
+}
+.box2{
+    width:60%;
+    height: 100%;
+    background-color: darkgoldenrod;
+}
+.content{
+    width: 100%;
+    height: 50%;
+    background-color: crimson;
+}
+.section{
+    width: 100%;
+    height: 50%;
+    background-color: darkmagenta;
+}
+footer{
+    width: 100%;
+    height: 20%;
+    background-color: fuchsia;
+}

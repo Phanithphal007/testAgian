@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   .box{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    animation: test 10s  ease-in-out infinite;
+   }
+   @keyframes test{
+    0%{
+        background-color: blue;
+
+    }
+    25%{
+        background-color: rgb(255, 1, 1);
+    }
+    50%{
+        background-color: rgb(51, 255, 0);
+    }
+    75%{
+        background-color: rgb(251, 3, 255);
+    }
+    100%{
+        background-color: rgb(255, 234, 0);
+    }
+
+   }
+</style>
+<body>
+    <div class="box"></div>
+      
+</body>
+</html>
